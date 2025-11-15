@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Beasiswa</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dosis:wght@200..800&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Quicksand:wght@300..700&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Saira:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="navbar">
+            <a id="home" href="index.html">Home</a>
+            <a id="contact" href="https://api.whatsapp.com/send/?phone=6288221998183&text&type=phone_number&app_absent=0">
+                My Number</a>
+
+               <h4 id="tanggal">
+                        <script>
+                        // Buat objek tanggal hari ini
+                        const today = new Date();
+
+                        // Opsi format (misal: 13 November 2025)
+                        const options = { day: 'numeric', month: 'long', year: 'numeric' };
+
+                        // Format tanggal dengan bahasa Indonesia
+                        const tanggalFormatted = today.toLocaleDateString('id-ID', options);
+
+                        // Isi elemen dengan id 'tanggal' dengan tanggal hari ini
+                        document.getElementById('tanggal').textContent = tanggalFormatted;
+                        </script>
+                    </h4>
+
+                   
+                </div>
+
+        <div class="mainpage">
+            
+            <h2 id="intro">Welcome to My Portofolio Website</h2>
+            <h5 id="katapembuka">My name is Matthew and this is my portofolio for scholarship and job vacancy.
+                <strong>I'm  17 this year and i'm eager to find a better future</strong><br>Let's make a wonderful life
+                together, shall we?
+            </h2>
+           <a href="biodata.html" id="tombolbiodata">Click here to know more</a>
+
+        </div>
+
+
+</div>
+</body>
+</html>
